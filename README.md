@@ -1,3 +1,5 @@
+> ⚠️ **收敛裁决（2026-12-31）**：本仓为**降级变体（非主线）** — 前沿候选线（Next 16.4 + React 19 最新栈试验）。企业管理面板域主线 = **YYC3-Administration**（旗舰 #5 · 85% 覆盖铁律 · `@yyc3/admin-shared` 路线）。本仓**不承接新功能**，仅维护/存档。详见 `registry/audits/YYC3-企业管理面板五仓收敛裁决-20261231.md`。
+
 <p align="center">
   <img src="./public/yyc3-family.png" alt="YYC³ Family — NebulaOS" width="100%" />
 </p>
